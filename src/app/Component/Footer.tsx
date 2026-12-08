@@ -83,17 +83,17 @@ export default function Footer() {
   return (
     <footer
       id="footer"
-      className="relative overflow-hidden border-t border-blue-100 bg-gradient-to-b from-white via-blue-50/40 to-white"
+      className="relative overflow-hidden border-t border-blue-100 bg-gradient-to-b from-white via-red-50/40 to-white"
     >
       {/* Background Decorations */}
-      <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-blue-100/50 blur-3xl" />
+      <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-red-100/50 blur-3xl" />
 
-      <div className="pointer-events-none absolute -right-40 top-40 h-96 w-96 rounded-full bg-cyan-100/50 blur-3xl" />
+      <div className="pointer-events-none absolute -right-40 top-40 h-96 w-96 rounded-full bg-red-100/50 blur-3xl" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6">
 
         {/* CTA Section */}
-        <div className="relative -mt-1 overflow-hidden rounded-b-3xl rounded-t-none bg-gradient-to-r from-blue-700 via-blue-600 to-cyan-600 px-7 py-12 shadow-xl shadow-blue-200/40 sm:px-12 lg:py-14">
+        <div className="relative -mt-1 overflow-hidden rounded-b-3xl rounded-t-none bg-gradient-to-r from-red-400 via-red-500 to-rose-600 px-7 py-12 shadow-xl shadow-red-200/40 sm:px-12 lg:py-14">
 
           <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full border border-white/10" />
 
@@ -112,7 +112,7 @@ export default function Footer() {
                 Ready to Transform Your Business?
               </h2>
 
-              <p className="mt-4 text-sm leading-7 text-blue-100 sm:text-base">
+              <p className="mt-4 text-sm leading-7 text-red-100 sm:text-base">
                 Let's turn your ideas into intelligent digital solutions.
                 Connect with ZYNOVA AI Solutions and take the next step
                 towards innovation.
@@ -122,7 +122,7 @@ export default function Footer() {
 
             <a
               href="/contact"
-              className="inline-flex shrink-0 items-center gap-3 rounded-full bg-white px-8 py-4 font-bold text-blue-700 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-blue-50 hover:shadow-xl"
+              className="inline-flex shrink-0 items-center gap-3 rounded-full bg-white px-8 py-4 font-bold text-red-700 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:shadow-xl"
             >
               Let's Talk 
               <ArrowRight size={19} />
@@ -139,7 +139,7 @@ export default function Footer() {
 
             <a href="/" className="inline-flex items-center gap-3">
 
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white shadow-lg shadow-blue-200">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-red-600 to-rose-500 text-white shadow-lg shadow-red-200">
                 <BrainCircuit size={27} />
               </div>
 
@@ -148,7 +148,7 @@ export default function Footer() {
                   ZYNOVA
                 </span>
 
-                <span className="text-xs font-semibold tracking-[0.25em] text-blue-600">
+                <span className="text-xs font-semibold tracking-[0.25em] text-red-600">
                   AI SOLUTIONS
                 </span>
               </div>
@@ -206,11 +206,11 @@ export default function Footer() {
                 <li key={service.name}>
                   <a
                     href={service.href}
-                    className="group inline-flex items-center gap-2 text-sm text-gray-600 transition-colors hover:text-blue-600"
+                    className="group inline-flex items-center gap-2 text-sm text-gray-600 transition-colors hover:text-red-600"
                   >
                     <ArrowUpRight
                       size={15}
-                      className="text-blue-500 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      className="text-red-500 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                     />
 
                     {service.name}
@@ -234,11 +234,11 @@ export default function Footer() {
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="group inline-flex items-center gap-2 text-sm text-gray-600 transition-colors hover:text-blue-600"
+                    className="group inline-flex items-center gap-2 text-sm text-gray-600 transition-colors hover:text-red-600"
                   >
                     <ArrowUpRight
                       size={15}
-                      className="text-blue-500 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      className="text-red-500 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                     />
 
                     {link.name}
@@ -252,7 +252,7 @@ export default function Footer() {
           {/* Resources and Contact */}
           <div className="lg:col-span-3">
 
-            <h3 className="mb-7 text-lg font-bold text-gray-900">
+            <h3 className="mb-7 text-lg font-bold text-gray-700">
               Explore
             </h3>
 
@@ -262,11 +262,11 @@ export default function Footer() {
                 <li key={resource.name}>
                   <a
                     href={resource.href}
-                    className="group inline-flex items-center gap-2 text-sm text-gray-600 transition-colors hover:text-blue-600"
+                    className="group inline-flex items-center gap-2 text-sm text-gray-600 transition-colors hover:text-red-600"
                   >
                     <ArrowUpRight
                       size={15}
-                      className="text-blue-500 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      className="text-red-500 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                     />
 
                     {resource.name}
@@ -279,7 +279,7 @@ export default function Footer() {
             {/* Contact Information */}
             <div className="mt-9">
 
-              <h4 className="mb-5 text-sm font-bold text-gray-900">
+              <h4 className="mb-5 text-sm font-bold text-gray-700">
                 Get In Touch
               </h4>
 
@@ -287,9 +287,9 @@ export default function Footer() {
 
                 <a
                   href="mailto:info@zynovaai.com"
-                  className="flex items-center gap-3 text-sm text-gray-600 transition-colors hover:text-blue-600"
+                  className="flex items-center gap-3 text-sm text-gray-600 transition-colors hover:text-red-600"
                 >
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-50 text-blue-600">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-red-50 text-red-600">
                     <Mail size={17} />
                   </span>
 
@@ -298,9 +298,9 @@ export default function Footer() {
 
                 <a
                   href="/contact"
-                  className="flex items-center gap-3 text-sm text-gray-600 transition-colors hover:text-blue-600"
+                  className="flex items-center gap-3 text-sm text-gray-600 transition-colors hover:text-red-600"
                 >
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-cyan-50 text-cyan-600">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-red-50 text-red-600">
                     <MapPin size={17} />
                   </span>
 
@@ -315,32 +315,32 @@ export default function Footer() {
         </div>
 
         {/* Technology Highlights */}
-        <div className="border-y border-blue-100 py-8">
+        <div className="border-y border-red-100 py-8">
 
           <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-5">
 
             <div className="flex items-center gap-2 text-sm font-semibold text-gray-600">
-              <BrainCircuit size={19} className="text-blue-600" />
+              <BrainCircuit size={19} className="text-red-600" />
               Artificial Intelligence
             </div>
 
             <div className="flex items-center gap-2 text-sm font-semibold text-gray-600">
-              <Code2 size={19} className="text-cyan-600" />
+              <Code2 size={19} className="text-red-600" />
               Software Development
             </div>
 
             <div className="flex items-center gap-2 text-sm font-semibold text-gray-600">
-              <Workflow size={19} className="text-purple-600" />
+              <Workflow size={19} className="text-red-600" />
               Smart Automation
             </div>
 
             <div className="flex items-center gap-2 text-sm font-semibold text-gray-600">
-              <Cloud size={19} className="text-blue-500" />
+              <Cloud size={19} className="text-red-500" />
               Cloud Solutions
             </div>
 
             <div className="flex items-center gap-2 text-sm font-semibold text-gray-600">
-              <Globe size={19} className="text-cyan-600" />
+              <Globe size={19} className="text-red-600" />
               Digital Innovation
             </div>
 
@@ -362,21 +362,21 @@ export default function Footer() {
 
             <a
               href="/privacy-policy"
-              className="text-sm text-gray-500 transition-colors hover:text-blue-600"
+              className="text-sm text-gray-500 transition-colors hover:text-red-600"
             >
               Privacy Policy
             </a>
 
             <a
               href="/terms"
-              className="text-sm text-gray-500 transition-colors hover:text-blue-600"
+              className="text-sm text-gray-500 transition-colors hover:text-red-600"
             >
               Terms & Conditions
             </a>
 
             <a
               href="/contact"
-              className="text-sm text-gray-500 transition-colors hover:text-blue-600"
+              className="text-sm text-gray-500 transition-colors hover:text-red-600"
             >
               Contact
             </a>
@@ -387,7 +387,7 @@ export default function Footer() {
           <a
             href="#home"
             aria-label="Back to top"
-            className="flex h-11 w-11 items-center justify-center rounded-xl border border-blue-100 bg-white text-blue-600 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white hover:shadow-lg"
+            className="flex h-11 w-11 items-center justify-center rounded-xl border border-red-100 bg-white text-red-600 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-red-600 hover:text-white hover:shadow-lg"
           >
             <ArrowUp size={20} />
           </a>

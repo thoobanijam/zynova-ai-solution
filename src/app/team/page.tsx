@@ -23,7 +23,7 @@ const teamMembers = [
     description:
       "Exploring intelligent technologies, machine learning concepts, and AI-powered solutions for modern business challenges.",
     initials: "AI",
-    gradient: "from-blue-500 to-cyan-400",
+    gradient: "from-red-500 to-red-400",
     icon: BrainCircuit,
     number: "01",
   },
@@ -33,7 +33,7 @@ const teamMembers = [
     description:
       "Building scalable applications, reliable software experiences, and technology solutions designed around business needs.",
     initials: "SE",
-    gradient: "from-violet-500 to-purple-400",
+    gradient: "from-red-500 to-red-400",
     icon: Code2,
     number: "02",
   },
@@ -117,22 +117,22 @@ const capabilities = [
 
 export default function TeamPage() {
   return (
-    <main className="overflow-hidden bg-[#fbfcff] text-slate-800">
+    <main className="overflow-hidden bg-[#fffbfb] text-slate-800">
       {/* HERO */}
-      <section className="relative overflow-hidden bg-[#f1f6ff] px-6 pb-24 pt-28 lg:px-10 lg:pb-32 lg:pt-36">
+      <section className="relative overflow-hidden bg-[#fff1f1] px-6 pb-24 pt-28 lg:px-10 lg:pb-32 lg:pt-36">
         <div className="absolute -right-32 -top-32 h-[500px] w-[500px] rounded-full bg-blue-200/40 blur-[100px]" />
         <div className="absolute -bottom-40 left-0 h-[450px] w-[450px] rounded-full bg-violet-200/40 blur-[110px]" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white/80 px-4 py-2 text-sm font-semibold text-blue-700 shadow-sm">
+            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-red-200 bg-white/80 px-4 py-2 text-sm font-semibold text-red-700 shadow-sm">
               <Users size={16} />
               People Behind Innovation
             </div>
 
             <h1 className="max-w-3xl text-5xl font-bold leading-[1.12] tracking-tight text-slate-900 sm:text-6xl lg:text-7xl">
               Great Ideas.
-              <span className="block text-blue-600">Shared Vision.</span>
+              <span className="block text-red-600">Shared Vision.</span>
               <span className="block">Smarter Future.</span>
             </h1>
 
@@ -144,7 +144,7 @@ export default function TeamPage() {
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 href="#our-team"
-                className="inline-flex items-center gap-3 rounded-full bg-blue-600 px-7 py-4 font-semibold text-white shadow-lg shadow-blue-200 transition hover:-translate-y-1 hover:bg-blue-700"
+                className="inline-flex items-center gap-3 rounded-full bg-red-600 px-7 py-4 font-semibold text-white shadow-lg shadow-red-200 transition hover:-translate-y-1 hover:bg-red-700"
               >
                 Explore Our Expertise
                 <ArrowRight size={19} />
@@ -152,14 +152,14 @@ export default function TeamPage() {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-4 font-semibold text-slate-700 transition hover:border-blue-400 hover:text-blue-600"
+                className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-4 font-semibold text-slate-700 transition hover:border-red-400 hover:text-red-600"
               >
                 Get in Touch
                 <ArrowUpRight size={18} />
               </Link>
             </div>
 
-            <div className="mt-12 flex flex-wrap gap-8 border-t border-blue-200 pt-8">
+            <div className="mt-12 flex flex-wrap gap-8 border-t border-red-200 pt-8">
               <div>
                 <p className="text-2xl font-bold text-slate-900">AI</p>
                 <p className="mt-1 text-sm text-slate-500">Innovation Focus</p>
@@ -177,27 +177,27 @@ export default function TeamPage() {
 
           {/* ABSTRACT TEAM ILLUSTRATION */}
           <div className="relative mx-auto w-full max-w-[500px]">
-            <div className="absolute inset-0 rounded-[3rem] bg-gradient-to-br from-blue-200/60 to-violet-200/60 blur-2xl" />
+            <div className="absolute inset-0 rounded-[3rem] bg-gradient-to-br from-red-200/60 to-violet-200/60 blur-2xl" />
 
             <div className="relative overflow-hidden rounded-[2.5rem] border border-white bg-white p-7 shadow-[0_25px_80px_rgba(59,130,246,0.12)] sm:p-10">
               <div className="flex items-center justify-between">
                 <div>
-                  <p className="text-sm font-semibold text-blue-600">
+                  <p className="text-sm font-semibold text-red-600">
                     ZYNOVA AI SOLUTIONS
                   </p>
                   <p className="mt-1 text-xs text-slate-400">
                     A connected world of ideas
                   </p>
                 </div>
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-50 text-blue-600">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-red-50 text-red-600">
                   <Sparkles size={22} />
                 </div>
               </div>
 
               <div className="relative my-12 flex h-64 items-center justify-center">
-                <div className="absolute h-64 w-64 rounded-full border border-dashed border-blue-200" />
-                <div className="absolute h-48 w-48 rounded-full border border-violet-200" />
-                <div className="absolute h-32 w-32 rounded-full bg-gradient-to-br from-blue-500 to-violet-500 shadow-xl shadow-blue-200" />
+                <div className="absolute h-64 w-64 rounded-full border border-dashed border-red-200" />
+                <div className="absolute h-48 w-48 rounded-full border border-red-200" />
+                <div className="absolute h-32 w-32 rounded-full bg-gradient-to-br from-red-500 to-red-500 shadow-xl shadow-red-200" />
 
                 <div className="relative z-10 flex h-24 w-24 items-center justify-center rounded-3xl border border-white/30 bg-white/15 text-white backdrop-blur-md">
                   <BrainCircuit size={48} strokeWidth={1.5} />
@@ -235,12 +235,12 @@ export default function TeamPage() {
       <section className="px-6 py-24 lg:px-10 lg:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
           <div>
-            <span className="text-sm font-bold uppercase tracking-[0.25em] text-violet-600">
+            <span className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
               Our Philosophy
             </span>
             <h2 className="mt-5 text-4xl font-bold leading-tight text-slate-900 sm:text-5xl">
               Innovation Is a
-              <span className="block text-violet-600">
+              <span className="block text-red-600">
                 Collaborative Journey.
               </span>
             </h2>
@@ -270,12 +270,12 @@ export default function TeamPage() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-16 flex flex-col justify-between gap-7 md:flex-row md:items-end">
             <div className="max-w-2xl">
-              <span className="text-sm font-bold uppercase tracking-[0.25em] text-blue-600">
+              <span className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
                 Areas of Expertise
               </span>
               <h2 className="mt-5 text-4xl font-bold text-slate-900 sm:text-5xl">
                 The Skills That
-                <span className="text-blue-600"> Move Ideas Forward.</span>
+                <span className="text-red-600"> Move Ideas Forward.</span>
               </h2>
               <p className="mt-5 text-lg leading-8 text-slate-600">
                 Explore the key disciplines and capabilities that inform our
@@ -283,7 +283,7 @@ export default function TeamPage() {
               </p>
             </div>
 
-            <div className="hidden h-20 w-20 items-center justify-center rounded-full border border-blue-200 bg-white text-blue-600 md:flex">
+            <div className="hidden h-20 w-20 items-center justify-center rounded-full border border-red-200 bg-white text-red-600 md:flex">
               <Users size={35} />
             </div>
           </div>
@@ -313,7 +313,7 @@ export default function TeamPage() {
                   </div>
 
                   <div className="relative mt-9">
-                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-blue-600">
+                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-red-600">
                       {member.role}
                     </p>
                     <h3 className="mt-3 text-2xl font-bold text-slate-900">
@@ -328,7 +328,7 @@ export default function TeamPage() {
                     <span className="text-sm font-semibold text-slate-700">
                       Explore Expertise
                     </span>
-                    <div className="flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 text-blue-600 transition group-hover:bg-blue-600 group-hover:text-white">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-full bg-red-50 text-red-600 transition group-hover:bg-red-600 group-hover:text-white">
                       <ArrowUpRight size={18} />
                     </div>
                   </div>
@@ -343,12 +343,12 @@ export default function TeamPage() {
       <section className="px-6 py-24 lg:px-10 lg:py-32">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto mb-16 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.25em] text-violet-600">
+            <span className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
               What Brings Us Together
             </span>
             <h2 className="mt-5 text-4xl font-bold text-slate-900 sm:text-5xl">
               More Than Technology.
-              <span className="block text-violet-600">A Shared Mindset.</span>
+              <span className="block text-red-600">A Shared Mindset.</span>
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
               Our principles shape how we approach challenges, work together,
@@ -363,9 +363,9 @@ export default function TeamPage() {
               return (
                 <div
                   key={value.title}
-                  className="rounded-3xl border border-slate-200 bg-white p-7 transition hover:border-violet-200 hover:shadow-lg"
+                  className="rounded-3xl border border-red-200 bg-white p-7 transition hover:border-red-200 hover:shadow-lg"
                 >
-                  <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-violet-50 text-violet-600">
+                  <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-red-50 text-red-600">
                     <Icon size={27} />
                   </div>
                   <h3 className="text-xl font-bold text-slate-900">
@@ -382,11 +382,11 @@ export default function TeamPage() {
       </section>
 
       {/* CAPABILITIES STRIP */}
-      <section className="bg-[#eef4ff] px-6 py-20 lg:px-10">
+      <section className="bg-[#fae8e8] px-6 py-20 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+              <p className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
                 Our Technology Landscape
               </p>
               <h2 className="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl">
@@ -398,7 +398,7 @@ export default function TeamPage() {
               {capabilities.map((capability) => (
                 <span
                   key={capability}
-                  className="rounded-full border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-blue-500 hover:text-blue-600"
+                  className="rounded-full border border-red-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-red-500 hover:text-red-600"
                 >
                   {capability}
                 </span>
@@ -410,7 +410,7 @@ export default function TeamPage() {
 
       {/* CONTACT CTA */}
       <section className="px-6 py-24 lg:px-10 lg:py-32">
-        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-blue-600 via-indigo-600 to-violet-600 px-8 py-16 text-center text-white shadow-2xl shadow-blue-200 sm:px-16 sm:py-20">
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-red-600 via-red-500 to-red-400 px-8 py-16 text-center text-white shadow-2xl shadow-red-200 sm:px-16 sm:py-20">
           <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full border border-white/10" />
           <div className="absolute -bottom-32 -right-16 h-96 w-96 rounded-full border border-white/10" />
 
@@ -423,14 +423,14 @@ export default function TeamPage() {
               Let's Create Something Meaningful Together.
             </h2>
 
-            <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-blue-100">
+            <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-red-100">
               Have an idea, a business challenge, or a digital project in mind?
               Let's start a conversation about what technology can make possible.
             </p>
 
             <Link
               href="/contact"
-              className="mt-10 inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 font-bold text-blue-700 shadow-lg transition hover:-translate-y-1 hover:bg-blue-50"
+              className="mt-10 inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 font-bold text-red-700 shadow-lg transition hover:-translate-y-1 hover:bg-red-50"
             >
               Connect With ZYNOVA
               <ArrowRight size={19} />

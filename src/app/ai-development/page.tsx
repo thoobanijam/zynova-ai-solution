@@ -31,6 +31,7 @@ import {
   RefreshCw,
   Users,
 } from "lucide-react";
+import WhyZyonovaImage from "../Component/WhyZyonovaImage";
 
 const aiServices = [
   {
@@ -931,6 +932,7 @@ export default function AIDevelopmentPage() {
           </div>
         </div>
       </section>
+      <WhyZyonovaImage/>
     </main>
   );
 }

@@ -26,7 +26,7 @@ const milestones = [
     description:
       "ZYNOVA AI Solutions is built around a simple idea: technology should make business easier, smarter, and more effective. Our vision is to help organizations turn complex challenges into practical digital opportunities.",
     icon: Lightbulb,
-    color: "from-cyan-400 to-blue-500",
+    color: "from-red-400 to-red-500",
     tag: "The Vision",
   },
   {
@@ -36,7 +36,7 @@ const milestones = [
     description:
       "We focus on creating a strong foundation through modern web development, custom software, intelligent applications, and cloud technologies. Every solution begins with understanding the problem it needs to solve.",
     icon: Code2,
-    color: "from-violet-500 to-purple-600",
+    color: "from-red-500 to-red-600",
     tag: "The Foundation",
   },
   {
@@ -46,7 +46,7 @@ const milestones = [
     description:
       "Artificial intelligence and automation are changing how businesses operate. Our direction is to explore practical ways to use intelligent technologies to simplify workflows, support decisions, and improve digital experiences.",
     icon: BrainCircuit,
-    color: "from-emerald-400 to-teal-500",
+    color: "from-red-400 to-red-500",
     tag: "The Innovation",
   },
   {
@@ -56,7 +56,7 @@ const milestones = [
     description:
       "Our journey continues with a focus on emerging technologies, thoughtful engineering, and meaningful digital transformation. We aim to build solutions that can grow alongside the businesses that use them.",
     icon: Rocket,
-    color: "from-orange-400 to-pink-500",
+    color: "from-red-400 to-red-500",
     tag: "The Future",
   },
 ];
@@ -191,12 +191,12 @@ export default function StoryPage() {
       <section className="relative bg-[#f8fafc] px-6 py-24 lg:px-10 lg:py-32">
         <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
           <div>
-            <p className="mb-5 text-sm font-bold uppercase tracking-[0.25em] text-blue-600">
+            <p className="mb-5 text-sm font-bold uppercase tracking-[0.25em] text-red-600">
               Where It All Begins
             </p>
             <h2 className="text-4xl font-bold leading-tight text-slate-900 sm:text-5xl">
               Technology With
-              <span className="block text-blue-600">A Clear Purpose.</span>
+              <span className="block text-red-600">A Clear Purpose.</span>
             </h2>
           </div>
 
@@ -227,12 +227,12 @@ export default function StoryPage() {
 
         <div className="relative mx-auto max-w-7xl">
           <div className="mx-auto mb-20 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.25em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
               Our Evolution
             </span>
             <h2 className="mt-5 text-4xl font-bold text-slate-900 sm:text-5xl">
               The Journey Behind
-              <span className="text-blue-600"> Our Vision</span>
+              <span className="text-red-600"> Our Vision</span>
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
               Every step represents a commitment to learning, creating, and
@@ -241,7 +241,7 @@ export default function StoryPage() {
           </div>
 
           <div className="relative">
-            <div className="absolute bottom-10 left-6 top-10 w-px bg-gradient-to-b from-cyan-400 via-blue-500 to-violet-500 md:left-1/2 md:-translate-x-1/2" />
+            <div className="absolute bottom-10 left-6 top-10 w-px bg-gradient-to-b from-red-400 via-red-400 to-red-500 md:left-1/2 md:-translate-x-1/2" />
 
             <div className="space-y-16 md:space-y-24">
               {milestones.map((item, index) => {
@@ -282,7 +282,7 @@ export default function StoryPage() {
                             <Icon size={27} />
                           </div>
                           <div>
-                            <span className="text-sm font-semibold uppercase tracking-wider text-blue-600">
+                            <span className="text-sm font-semibold uppercase tracking-wider text-red-600">
                               {item.year}
                             </span>
                             <p className="mt-1 text-xs font-medium text-slate-400">
@@ -330,12 +330,12 @@ export default function StoryPage() {
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
-              <span className="text-sm font-bold uppercase tracking-[0.25em] text-cyan-300">
+              <span className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
                 What Guides Us
               </span>
               <h2 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl">
                 Our Journey Is Guided By
-                <span className="text-cyan-300"> Purpose.</span>
+                <span className="text-red-600"> Purpose.</span>
               </h2>
               <p className="mt-7 max-w-lg text-lg leading-8 text-slate-300">
                 The way we think, design, and build is shaped by principles
@@ -343,7 +343,7 @@ export default function StoryPage() {
               </p>
               <Link
                 href="/about"
-                className="mt-9 inline-flex items-center gap-3 font-semibold text-cyan-300 transition hover:gap-5"
+                className="mt-9 inline-flex items-center gap-3 font-semibold text-red-600 transition hover:gap-5"
               >
                 Discover Who We Are
                 <ArrowRight size={19} />
@@ -356,12 +356,12 @@ export default function StoryPage() {
                 return (
                   <div
                     key={item.title}
-                    className="rounded-3xl border border-white/10 bg-white/[0.06] p-7 transition hover:border-cyan-300/40 hover:bg-white/[0.09]"
+                    className="rounded-3xl border border-white/10 bg-white/[0.06] p-7 transition hover:border-red-600/40 hover:bg-white/[0.09]"
                   >
-                    <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-cyan-300/10 text-cyan-300">
+                    <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-red-50 text-red-600">
                       <Icon size={25} />
                     </div>
-                    <span className="text-xs font-bold tracking-widest text-cyan-300">
+                    <span className="text-xs font-bold tracking-widest text-red-600">
                       0{index + 1}
                     </span>
                     <h3 className="mt-3 text-xl font-bold">{item.title}</h3>
@@ -380,12 +380,12 @@ export default function StoryPage() {
       <section className="bg-[#f8fafc] px-6 py-24 lg:px-10 lg:py-32">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.25em] text-violet-600">
+            <span className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
               What We Explore
             </span>
             <h2 className="mt-5 text-4xl font-bold text-slate-900 sm:text-5xl">
               Building Across the
-              <span className="text-violet-600"> Digital Landscape.</span>
+              <span className="text-red-600"> Digital Landscape.</span>
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
               We bring together modern technologies and creative thinking to
@@ -397,9 +397,9 @@ export default function StoryPage() {
             {focusAreas.map((area, index) => (
               <div
                 key={area}
-                className="group flex items-center gap-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl"
+                className="group flex items-center gap-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-red-200 hover:shadow-xl"
               >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-violet-600 text-white transition group-hover:scale-110">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-red-600 to-red-600 text-white transition group-hover:scale-110">
                   {index === 0 && <BrainCircuit size={23} />}
                   {index === 1 && <Code2 size={23} />}
                   {index === 2 && <Layers3 size={23} />}
@@ -415,7 +415,7 @@ export default function StoryPage() {
                 </div>
                 <ArrowUpRight
                   size={19}
-                  className="text-slate-400 transition group-hover:text-blue-600"
+                  className="text-slate-400 transition group-hover:text-red-600"
                 />
               </div>
             ))}
@@ -425,21 +425,21 @@ export default function StoryPage() {
 
       {/* FUTURE SECTION */}
       <section className="relative overflow-hidden bg-white px-6 py-24 lg:px-10 lg:py-32">
-        <div className="absolute -right-32 top-0 h-96 w-96 rounded-full bg-cyan-100/60 blur-3xl" />
-        <div className="absolute -left-32 bottom-0 h-96 w-96 rounded-full bg-violet-100/60 blur-3xl" />
+        <div className="absolute -right-32 top-0 h-96 w-96 rounded-full bg-red-100/60 blur-3xl" />
+        <div className="absolute -left-32 bottom-0 h-96 w-96 rounded-full bg-red-100/60 blur-3xl" />
 
         <div className="relative mx-auto max-w-5xl text-center">
-          <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-violet-600 text-white shadow-xl shadow-blue-200">
+          <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-red-600 to-red-600 text-white shadow-xl shadow-red-200">
             <Rocket size={31} />
           </div>
 
-          <p className="mt-8 text-sm font-bold uppercase tracking-[0.25em] text-blue-600">
+          <p className="mt-8 text-sm font-bold uppercase tracking-[0.25em] text-red-600">
             The Next Chapter
           </p>
 
           <h2 className="mt-5 text-4xl font-bold leading-tight text-slate-900 sm:text-6xl">
             The Future Is Not Just
-            <span className="block bg-gradient-to-r from-blue-600 to-violet-600 bg-clip-text text-transparent">
+            <span className="block bg-gradient-to-r from-red-600 to-red-600 bg-clip-text text-transparent">
               Something We Imagine.
             </span>
             <span className="block">It's Something We Build.</span>
@@ -453,7 +453,7 @@ export default function StoryPage() {
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-3 rounded-full bg-blue-600 px-8 py-4 font-semibold text-white shadow-lg shadow-blue-200 transition hover:-translate-y-1 hover:bg-blue-700"
+              className="inline-flex items-center gap-3 rounded-full bg-red-600 px-8 py-4 font-semibold text-white shadow-lg shadow-red-200 transition hover:-translate-y-1 hover:bg-red-700"
             >
               Start a Conversation
               <ArrowRight size={19} />
@@ -461,7 +461,7 @@ export default function StoryPage() {
 
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-8 py-4 font-semibold text-slate-700 transition hover:border-blue-400 hover:text-blue-600"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-8 py-4 font-semibold text-slate-700 transition hover:border-red-400 hover:text-red-600"
             >
               Explore Our Services
               <ArrowUpRight size={18} />

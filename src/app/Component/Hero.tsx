@@ -12,9 +12,9 @@ export default function Hero() {
       {/* Background effects */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_75%_35%,rgba(59,130,246,0.09),transparent_35%)]" />
 
-      <div className="absolute -right-40 top-20 h-[500px] w-[500px] rounded-full bg-blue-500/10 blur-[140px]" />
+      <div className="absolute -right-40 top-20 h-[500px] w-[500px] rounded-full bg-red-500/10 blur-[140px]" />
 
-      <div className="absolute -left-40 bottom-0 h-[400px] w-[400px] rounded-full bg-purple-500/10 blur-[130px]" />
+      <div className="absolute -left-40 bottom-0 h-[400px] w-[400px] rounded-full bg-red-500/10 blur-[130px]" />
 
       {/* Background grid */}
       <div
@@ -33,20 +33,20 @@ export default function Hero() {
         <div className="z-10 max-w-2xl">
 
           {/* Top Badge */}
-          <div className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-blue-100 bg-blue-50/80 px-4 py-2 text-sm font-medium text-blue-700">
+          <div className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-red-200 bg-red-50/80 px-4 py-2 text-sm font-medium text-red-700 ">
             <Sparkles size={16} />
             Innovating the Future with AI
           </div>
 
           {/* Small Heading */}
-          <p className="mb-5 text-sm font-semibold uppercase tracking-[0.22em] text-blue-600">
+          <p className="mb-5 text-sm font-semibold uppercase tracking-[0.22em] text-gray-600">
             Zynova AI Solutions
           </p>
 
           {/* Main Heading */}
           <h1 className="text-4xl font-bold leading-[1.15] tracking-tight text-gray-950 sm:text-5xl md:text-6xl lg:text-7xl">
             Empower Your Business With{" "}
-            <span className="bg-gradient-to-r from-cyan-500 via-blue-600 to-purple-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-br from-red-400 to-rose-500 bg-clip-text text-transparent">
               Intelligent Technology
             </span>
           </h1>
@@ -71,7 +71,7 @@ export default function Hero() {
 
            <Link
   href="/explore-solutions"
-  className="group inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-500/30 sm:text-base"
+  className="group inline-flex items-center gap-3 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-red-500/20 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-red-500/30 sm:text-base"
 >
   Explore Our Solutions
   <ArrowRight
@@ -82,9 +82,9 @@ export default function Hero() {
 
             <Link
               href="/contact"
-              className="inline-flex items-center gap-3 rounded-xl border border-gray-200 bg-white px-7 py-4 text-sm font-semibold text-gray-800 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-300 hover:bg-blue-50 sm:text-base"
+              className="inline-flex items-center gap-3 rounded-xl border border-gray-200 bg-white px-7 py-4 text-sm font-semibold text-gray-700 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-red-300 hover:bg-red-50 sm:text-base"
             >
-              <Play size={17} className="text-blue-600" />
+              <Play size={17} className="text-red-600" />
               Let's Talk
             </Link>
 
@@ -94,17 +94,17 @@ export default function Hero() {
           <div className="mt-12 flex flex-wrap gap-x-8 gap-y-4 text-sm font-medium text-gray-600">
 
             <div className="flex items-center gap-2">
-              <Bot size={18} className="text-blue-600" />
+              <Bot size={18} className="text-red-600" />
               AI Solutions
             </div>
 
             <div className="flex items-center gap-2">
-              <Code2 size={18} className="text-purple-600" />
+              <Code2 size={18} className="text-red-600" />
               Software Development
             </div>
 
             <div className="flex items-center gap-2">
-              <Zap size={18} className="text-cyan-600" />
+              <Zap size={18} className="text-red-600" />
               Smart Automation
             </div>
 
@@ -147,20 +147,20 @@ export default function Hero() {
         <div className="relative flex items-center justify-center py-10 lg:py-0">
 
           {/* Outer glow */}
-          <div className="absolute h-[300px] w-[300px] rounded-full bg-blue-500/10 blur-[100px] sm:h-[450px] sm:w-[450px]" />
+          <div className="absolute h-[300px] w-[300px] rounded-full bg-red-500/10 blur-[100px] sm:h-[450px] sm:w-[450px]" />
 
           {/* AI Orb */}
-          <div className="relative flex h-[290px] w-[290px] items-center justify-center rounded-full border border-blue-200/70 bg-gradient-to-br from-blue-50 via-white to-purple-50 shadow-[0_0_100px_rgba(59,130,246,0.12)] sm:h-[430px] sm:w-[430px]">
+          <div className="relative flex h-[290px] w-[290px] items-center justify-center rounded-full border border-red-200/70 bg-gradient-to-br from-red-50 via-white to-rose-50 shadow-[0_0_100px_rgba(236,79,79,0.12)] sm:h-[430px] sm:w-[430px]">
 
             {/* Rings */}
-            <div className="absolute inset-6 rounded-full border border-blue-200/60" />
+            <div className="absolute inset-6 rounded-full border border-red-200/60" />
 
-            <div className="absolute inset-14 rounded-full border border-cyan-200/60" />
+            <div className="absolute inset-14 rounded-full border border-red-200/60" />
 
-            <div className="absolute inset-24 rounded-full border border-purple-200/60" />
+            <div className="absolute inset-24 rounded-full border border-red-200/60" />
 
             {/* Inner Orb */}
-            <div className="relative flex h-32 w-32 items-center justify-center rounded-full bg-gradient-to-br from-cyan-400 via-blue-600 to-purple-600 shadow-[0_0_70px_rgba(59,130,246,0.4)] sm:h-48 sm:w-48">
+            <div className="relative flex h-32 w-32 items-center justify-center rounded-full bg-gradient-to-br from-red-400 via-red-600 to-rose-600 shadow-[0_0_70px_rgba(236,79,79,0.4)] sm:h-48 sm:w-48">
 
               <div className="absolute inset-2 rounded-full border border-white/30" />
 
@@ -172,10 +172,10 @@ export default function Hero() {
             </div>
 
             {/* Floating Card - AI */}
-            <div className="absolute -right-2 top-8 rounded-2xl border border-gray-100 bg-white/90 p-4 shadow-xl shadow-blue-900/5 backdrop-blur-xl sm:-right-10 sm:top-16 sm:p-5">
+            <div className="absolute -right-2 top-8 rounded-2xl border border-gray-100 bg-white/90 p-4 shadow-xl shadow-red-900/5 backdrop-blur-xl sm:-right-10 sm:top-16 sm:p-5">
               <div className="flex items-center gap-3">
 
-                <div className="rounded-xl bg-blue-50 p-3 text-blue-600">
+                <div className="rounded-xl bg-red-50 p-3 text-red-600">
                   <Bot size={21} />
                 </div>
 

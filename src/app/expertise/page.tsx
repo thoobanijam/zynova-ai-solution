@@ -168,20 +168,20 @@ export default function ExpertisePage() {
     <main className="overflow-hidden bg-white text-slate-800">
       {/* HERO SECTION */}
       <section className="relative overflow-hidden bg-[#f7f8fc] px-6 pb-24 pt-28 lg:px-10 lg:pb-32 lg:pt-36">
-        <div className="absolute -right-40 -top-32 h-[550px] w-[550px] rounded-full bg-blue-200/40 blur-[120px]" />
-        <div className="absolute -bottom-40 left-0 h-[450px] w-[450px] rounded-full bg-violet-200/40 blur-[120px]" />
+        <div className="absolute -right-40 -top-32 h-[550px] w-[550px] rounded-full bg-red-200/40 blur-[120px]" />
+        <div className="absolute -bottom-40 left-0 h-[450px] w-[450px] rounded-full bg-red-200/40 blur-[120px]" />
 
         <div className="relative mx-auto max-w-7xl">
           <div className="grid gap-16 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
             <div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-4 py-2 text-sm font-semibold text-blue-700 shadow-sm">
+              <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-white px-4 py-2 text-sm font-semibold text-red-700 shadow-sm">
                 <Sparkles size={16} />
                 Technology & Innovation
               </div>
 
               <h1 className="mt-8 max-w-4xl text-5xl font-bold leading-[1.1] tracking-tight text-slate-900 sm:text-6xl lg:text-7xl">
                 Expertise That
-                <span className="block text-blue-600">Transforms Ideas.</span>
+                <span className="block text-red-600">Transforms Ideas.</span>
               </h1>
 
               <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-600">
@@ -194,7 +194,7 @@ export default function ExpertisePage() {
               <div className="mt-10 flex flex-wrap gap-4">
                 <Link
                   href="#expertise-areas"
-                  className="inline-flex items-center gap-3 rounded-full bg-slate-900 px-7 py-4 font-semibold text-white transition hover:bg-blue-700"
+                  className="inline-flex items-center gap-3 rounded-full bg-red-700 px-7 py-4 font-semibold text-white transition hover:bg-red-800"
                 >
                   Explore Our Expertise
                   <ArrowRight size={18} />
@@ -202,7 +202,7 @@ export default function ExpertisePage() {
 
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-4 font-semibold text-slate-700 transition hover:border-blue-500 hover:text-blue-600"
+                  className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-4 font-semibold text-slate-700 transition hover:border-red-500 hover:text-red-600"
                 >
                   Discuss a Project
                   <ArrowUpRight size={18} />
@@ -230,21 +230,21 @@ export default function ExpertisePage() {
                 <div className="relative my-10 flex h-[300px] items-center justify-center">
                   <div className="absolute h-64 w-64 rounded-full border border-dashed border-blue-200" />
                   <div className="absolute h-48 w-48 rounded-full border border-violet-200" />
-                  <div className="absolute h-32 w-32 rounded-full bg-gradient-to-br from-blue-500 to-violet-600 shadow-xl shadow-blue-200" />
+                  <div className="absolute h-32 w-32 rounded-full bg-gradient-to-br from-red-500 to-red-600 shadow-xl shadow-blue-200" />
 
                   <div className="relative flex h-24 w-24 items-center justify-center rounded-3xl border border-white/20 bg-white/10 text-white backdrop-blur-md">
                     <BrainCircuit size={48} />
                   </div>
 
-                  <div className="absolute left-5 top-10 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-blue-600 shadow-lg">
+                  <div className="absolute left-5 top-10 flex h-14 w-14 items-center justify-center rounded-2xl bg-red-100 text-red-600 shadow-lg">
                     <Code2 size={26} />
                   </div>
 
-                  <div className="absolute right-5 top-10 flex h-14 w-14 items-center justify-center rounded-2xl bg-violet-100 text-violet-600 shadow-lg">
+                  <div className="absolute right-5 top-10 flex h-14 w-14 items-center justify-center rounded-2xl bg-red-100 text-red-600 shadow-lg">
                     <Cloud size={26} />
                   </div>
 
-                  <div className="absolute bottom-8 left-10 flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-100 text-cyan-600 shadow-lg">
+                  <div className="absolute bottom-8 left-10 flex h-14 w-14 items-center justify-center rounded-2xl bg-red-100 text-cyan-600 shadow-lg">
                     <Workflow size={26} />
                   </div>
 
@@ -255,19 +255,19 @@ export default function ExpertisePage() {
 
                 <div className="grid grid-cols-3 gap-3 border-t border-slate-100 pt-5 text-center">
                   <div>
-                    <BrainCircuit className="mx-auto text-blue-600" size={20} />
+                    <BrainCircuit className="mx-auto text-red-600" size={20} />
                     <p className="mt-2 text-xs font-semibold text-slate-600">
                       AI
                     </p>
                   </div>
                   <div>
-                    <Code2 className="mx-auto text-violet-600" size={20} />
+                    <Code2 className="mx-auto text-red-600" size={20} />
                     <p className="mt-2 text-xs font-semibold text-slate-600">
                       Engineering
                     </p>
                   </div>
                   <div>
-                    <Workflow className="mx-auto text-cyan-600" size={20} />
+                    <Workflow className="mx-auto text-red-600" size={20} />
                     <p className="mt-2 text-xs font-semibold text-slate-600">
                       Automation
                     </p>
@@ -296,12 +296,12 @@ export default function ExpertisePage() {
       <section className="px-6 py-24 lg:px-10 lg:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
-            <p className="text-sm font-bold uppercase tracking-[0.25em] text-violet-600">
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
               Our Approach to Technology
             </p>
             <h2 className="mt-5 text-4xl font-bold leading-tight text-slate-900 sm:text-5xl">
               More Than Code.
-              <span className="block text-violet-600">
+              <span className="block text-red-600">
                 Solutions With Purpose.
               </span>
             </h2>
@@ -334,12 +334,12 @@ export default function ExpertisePage() {
       >
         <div className="mx-auto max-w-7xl">
           <div className="mb-20 max-w-3xl">
-            <span className="text-sm font-bold uppercase tracking-[0.25em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
               What We Do
             </span>
             <h2 className="mt-5 text-4xl font-bold leading-tight text-slate-900 sm:text-5xl">
               Our Expertise,
-              <span className="text-blue-600"> In Detail.</span>
+              <span className="text-red-600"> In Detail.</span>
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
               Explore the technology disciplines that shape our solutions and
@@ -354,7 +354,7 @@ export default function ExpertisePage() {
               return (
                 <article
                   key={area.number}
-                  className="group grid overflow-hidden rounded-[2rem] border border-slate-200 bg-white transition duration-300 hover:border-blue-200 hover:shadow-xl lg:grid-cols-[0.35fr_1.65fr]"
+                  className="group grid overflow-hidden rounded-[2rem] border border-slate-200 bg-white transition duration-300 hover:border-red-200 hover:shadow-xl lg:grid-cols-[0.35fr_1.65fr]"
                 >
                   {/* LEFT PANEL */}
                   <div
@@ -381,7 +381,7 @@ export default function ExpertisePage() {
                   {/* RIGHT PANEL */}
                   <div className="p-8 sm:p-10 lg:p-12">
                     <div className="flex flex-wrap items-center gap-3">
-                      <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-600">
+                      <span className="rounded-full bg-red-50 px-3 py-1 text-xs font-semibold text-red-600">
                         {area.number}
                       </span>
                       <span className="text-sm text-slate-400">
@@ -409,7 +409,7 @@ export default function ExpertisePage() {
                         >
                           <CheckCircle2
                             size={17}
-                            className="shrink-0 text-blue-600"
+                            className="shrink-0 text-red-600"
                           />
                           <span className="text-sm font-medium text-slate-700">
                             {detail}
@@ -424,7 +424,7 @@ export default function ExpertisePage() {
                       </span>
                       <ArrowUpRight
                         size={21}
-                        className="text-blue-600 transition duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                        className="text-red-600 transition duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
                       />
                     </div>
                   </div>
@@ -440,17 +440,17 @@ export default function ExpertisePage() {
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
-              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-violet-50 text-violet-600">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-red-50 text-red-600">
                 <Layers3 size={29} />
               </div>
 
-              <p className="mt-7 text-sm font-bold uppercase tracking-[0.25em] text-violet-600">
+              <p className="mt-7 text-sm font-bold uppercase tracking-[0.25em] text-red-600">
                 Technology Capabilities
               </p>
 
               <h2 className="mt-4 text-4xl font-bold leading-tight text-slate-900 sm:text-5xl">
                 A Connected
-                <span className="block text-violet-600"> Technology Stack.</span>
+                <span className="block text-red-600"> Technology Stack.</span>
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-slate-600">
@@ -472,9 +472,9 @@ export default function ExpertisePage() {
                 {capabilities.map((capability, index) => (
                   <div
                     key={capability}
-                    className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-sm transition hover:border-violet-200 hover:shadow-md"
+                    className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-sm transition hover:border-red-200 hover:shadow-md"
                   >
-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-violet-50 text-violet-600">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-red-50 text-red-600">
                       <CheckCircle2 size={18} />
                     </div>
                     <span className="text-sm font-semibold text-slate-700">
@@ -484,8 +484,8 @@ export default function ExpertisePage() {
                 ))}
               </div>
 
-              <div className="mt-6 rounded-2xl bg-gradient-to-r from-blue-600 to-violet-600 p-6 text-white">
-                <p className="text-sm font-semibold text-blue-100">
+              <div className="mt-6 rounded-2xl bg-gradient-to-r from-red-500 to-pink-600 p-6 text-white">
+                <p className="text-sm font-semibold text-red-100">
                   Our Technology Philosophy
                 </p>
                 <p className="mt-2 text-lg font-bold leading-7">
@@ -499,15 +499,15 @@ export default function ExpertisePage() {
       </section>
 
       {/* OUR PROCESS */}
-      <section className="bg-[#f1f5ff] px-6 py-24 lg:px-10 lg:py-28">
+      <section className="bg-[#fcf1f2] px-6 py-24 lg:px-10 lg:py-28">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.25em] text-blue-600">
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-red-600">
               How We Approach Solutions
             </p>
             <h2 className="mt-5 text-4xl font-bold text-slate-900 sm:text-5xl">
               From Challenge to
-              <span className="text-blue-600"> Possibility.</span>
+              <span className="text-red-600"> Possibility.</span>
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
               We follow a purpose-driven approach that keeps every stage
@@ -519,21 +519,21 @@ export default function ExpertisePage() {
             {principles.map((principle, index) => (
               <div
                 key={principle.number}
-                className="relative rounded-3xl border border-blue-100 bg-white p-7 shadow-sm"
+                className="relative rounded-3xl border border-red-100 bg-white p-7 shadow-sm"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-4xl font-black text-blue-100">
+                  <span className="text-4xl font-black text-red-100">
                     {principle.number}
                   </span>
                   {index !== principles.length - 1 && (
                     <ArrowRight
                       size={19}
-                      className="hidden text-blue-300 lg:block"
+                      className="hidden text-red-300 lg:block"
                     />
                   )}
                 </div>
 
-                <h3 className="mt-6 text-xl font-bold text-slate-900">
+                <h3 className="mt-6 text-xl font-bold text-red-900">
                   {principle.title}
                 </h3>
                 <p className="mt-4 text-sm leading-7 text-slate-600">
@@ -547,20 +547,20 @@ export default function ExpertisePage() {
 
       {/* FINAL CTA */}
       <section className="px-6 py-24 lg:px-10 lg:py-32">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-slate-900 px-8 py-16 text-white sm:px-14 sm:py-20">
-          <div className="absolute -right-40 -top-40 h-[450px] w-[450px] rounded-full bg-blue-500/20 blur-[100px]" />
-          <div className="absolute -bottom-40 -left-40 h-[450px] w-[450px] rounded-full bg-violet-500/20 blur-[100px]" />
+        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-red-900 px-8 py-16 text-white sm:px-14 sm:py-20">
+          <div className="absolute -right-40 -top-40 h-[450px] w-[450px] rounded-full bg-red-500/20 blur-[100px]" />
+          <div className="absolute -bottom-40 -left-40 h-[450px] w-[450px] rounded-full bg-red-500/20 blur-[100px]" />
 
           <div className="relative grid gap-12 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-blue-200">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-red-200">
                 <Lightbulb size={16} />
                 Let's Innovate Together
               </div>
 
               <h2 className="mt-7 max-w-3xl text-4xl font-bold leading-tight sm:text-5xl">
                 Your Challenge.
-                <span className="block text-blue-300">Our Technology.</span>
+                <span className="block text-red-300">Our Technology.</span>
                 A Better Possibility.
               </h2>
 

@@ -19,6 +19,7 @@ import {
   TrendingUp,
   Code2,
 } from "lucide-react";
+import ImageNav from "../Component/ImageNav";
 
 const reasons = [
   {
@@ -108,27 +109,27 @@ const commitments = [
 
 export default function WhyZynovaPage() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#fffefa] text-slate-900">
+    <main className="min-h-screen overflow-hidden bg-[#faf5f5] text-slate-900">
 
       {/* HERO SECTION */}
       <section className="relative px-6 pb-24 pt-28 sm:px-10 lg:px-20 lg:pb-32 lg:pt-36">
 
         {/* Background effects */}
-        <div className="pointer-events-none absolute right-0 top-0 h-[550px] w-[550px] rounded-full bg-blue-100/50 blur-[140px]" />
-        <div className="pointer-events-none absolute left-0 top-40 h-[350px] w-[350px] rounded-full bg-violet-100/40 blur-[120px]" />
+        <div className="pointer-events-none absolute right-0 top-0 h-[550px] w-[550px] rounded-full bg-red-100/50 blur-[140px]" />
+        <div className="pointer-events-none absolute left-0 top-40 h-[350px] w-[350px] rounded-full bg-red-100/40 blur-[120px]" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
 
           {/* Left content */}
           <div>
-            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-medium text-blue-700">
+            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-4 py-2 text-sm font-medium text-red-700">
               <Sparkles size={15} />
               The ZYNOVA Difference
             </div>
 
             <h1 className="text-5xl font-bold leading-[1.12] tracking-tight sm:text-6xl lg:text-7xl">
               Why Choose
-              <span className="block bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 bg-clip-text text-transparent">
+              <span className="block bg-gradient-to-r from-red-500 via-red-600 to-violet-500 bg-clip-text text-transparent">
                 ZYNOVA?
               </span>
             </h1>
@@ -628,6 +629,7 @@ export default function WhyZynovaPage() {
           </div>
         </div>
       </section>
+<ImageNav/>
 
     </main>
   );

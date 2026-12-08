@@ -151,22 +151,22 @@ export default function Technologies() {
       className="relative overflow-hidden bg-gradient-to-b from-white via-blue-50/40 to-white px-6 py-24 sm:py-28"
     >
       {/* Background decoration */}
-      <div className="pointer-events-none absolute -left-40 top-40 h-96 w-96 rounded-full bg-blue-100/60 blur-3xl" />
-      <div className="pointer-events-none absolute -right-40 top-[35%] h-96 w-96 rounded-full bg-cyan-100/50 blur-3xl" />
+      <div className="pointer-events-none absolute -left-40 top-40 h-96 w-96 rounded-full bg-red-100/60 blur-3xl" />
+      <div className="pointer-events-none absolute -right-40 top-[35%] h-96 w-96 rounded-full bg-rose-100/50 blur-3xl" />
       <div className="pointer-events-none absolute bottom-10 left-1/3 h-80 w-80 rounded-full bg-purple-100/40 blur-3xl" />
 
       <div className="relative z-10 mx-auto max-w-7xl">
 
         {/* Heading */}
         <div className="mx-auto mb-16 max-w-3xl text-center">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-5 py-2 text-sm font-semibold text-blue-700">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-5 py-2 text-sm font-semibold text-red-700">
             <Sparkles size={17} />
             Our Technology Stack
           </div>
 
           <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
             Powered by Modern
-            <span className="mt-2 block bg-gradient-to-r from-blue-600 via-cyan-500 to-purple-600 bg-clip-text text-transparent">
+            <span className="mt-2 block bg-gradient-to-br from-red-400 to-rose-500 bg-clip-text text-transparent">
               Technology & Innovation
             </span>
           </h2>
@@ -186,7 +186,7 @@ export default function Technologies() {
             return (
               <div
                 key={category.title}
-                className="rounded-3xl border border-blue-100 bg-white/90 p-6 shadow-sm transition-all duration-300 hover:shadow-lg sm:p-8"
+                className="rounded-3xl border border-red-100 bg-white/90 p-6 shadow-sm transition-all duration-300 hover:shadow-lg sm:p-8"
               >
                 {/* Category heading */}
                 <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -197,7 +197,7 @@ export default function Technologies() {
                   </div>
 
                   <div>
-                    <h3 className="text-xl font-bold text-gray-900 sm:text-2xl">
+                    <h3 className="text-xl font-bold text-gray-700 sm:text-2xl">
                       {category.title}
                     </h3>
                     <p className="mt-1 text-sm text-gray-500">
@@ -211,14 +211,14 @@ export default function Technologies() {
                   {category.technologies.map((technology) => (
                     <div
                       key={technology.name}
-                      className="group flex items-center gap-4 rounded-2xl border border-gray-100 bg-gradient-to-r from-white to-blue-50/40 p-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:bg-blue-50/70 hover:shadow-md"
+                      className="group flex items-center gap-4 rounded-2xl border border-gray-100 bg-gradient-to-r from-white to-red-50/40 p-4 transition-all duration-300 hover:-translate-y-1 hover:border-red-200 hover:bg-red-50/70 hover:shadow-md"
                     >
-                      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-blue-100 bg-white text-xl font-bold text-blue-700 shadow-sm">
+                      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-red-100 bg-white text-xl font-bold text-red-700 shadow-sm">
                         {technology.icon}
                       </div>
 
                       <div>
-                        <h4 className="font-bold text-gray-900 transition-colors group-hover:text-blue-600">
+                        <h4 className="font-bold text-gray-900 transition-colors group-hover:text-red-600">
                           {technology.name}
                         </h4>
                         <p className="mt-1 text-xs leading-5 text-gray-500">
@@ -236,7 +236,7 @@ export default function Technologies() {
         {/* Development tools */}
         <div className="mt-20">
           <div className="mb-10 text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Our Development Environment
             </span>
 
@@ -254,9 +254,9 @@ export default function Technologies() {
             {developmentTools.map((tool) => (
               <div
                 key={tool.name}
-                className="rounded-2xl border border-blue-100 bg-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg"
+                className="rounded-2xl border border-red-100 bg-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-red-300 hover:shadow-lg"
               >
-                <div className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+                <div className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-red-50 text-red-600">
                   <Terminal size={23} />
                 </div>
 
@@ -272,7 +272,7 @@ export default function Technologies() {
         {/* Technology benefits */}
         <div className="mt-24">
           <div className="mx-auto mb-12 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Our Technology Approach
             </span>
 
@@ -293,9 +293,9 @@ export default function Technologies() {
               return (
                 <div
                   key={benefit.title}
-                  className="rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl"
+                  className="rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-red-200 hover:shadow-xl"
                 >
-                  <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-50 to-cyan-50 text-blue-600">
+                  <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-red-50 to-rose-50 text-red-600">
                     <Icon size={28} />
                   </div>
 
@@ -313,12 +313,12 @@ export default function Technologies() {
         </div>
 
         {/* CTA */}
-        <div className="relative mt-24 overflow-hidden rounded-3xl border border-blue-100 bg-gradient-to-r from-blue-50 via-white to-cyan-50 px-8 py-14 text-center sm:px-14">
-          <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-cyan-100/70 blur-2xl" />
-          <div className="pointer-events-none absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-blue-100/70 blur-2xl" />
+        <div className="relative mt-24 overflow-hidden rounded-3xl border border-red-100 bg-gradient-to-r from-red-50 via-white to-rose-50 px-8 py-14 text-center sm:px-14">
+          <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-rose-100/70 blur-2xl" />
+          <div className="pointer-events-none absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-red-100/70 blur-2xl" />
 
           <div className="relative z-10 mx-auto max-w-3xl">
-            <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-lg shadow-blue-200">
+            <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-red-600 text-white shadow-lg shadow-red-200">
               <Cpu size={29} />
             </div>
 
@@ -334,7 +334,7 @@ export default function Technologies() {
 
            <Link
   href="/contact"
-  className="mt-8 inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-blue-600 to-cyan-500 px-8 py-4 font-bold text-white shadow-lg shadow-blue-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+  className="mt-8 inline-flex items-center gap-3 rounded-full bg-gradient-to-br from-red-600 to-rose-600 px-8 py-4 font-bold text-white shadow-lg shadow-red-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
 >
   Discuss Your Project
   <ArrowRight size={19} />

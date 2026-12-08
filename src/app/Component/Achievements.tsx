@@ -150,14 +150,14 @@ export default function Achievements() {
 
         {/* Main heading */}
         <div className="mx-auto mb-20 max-w-3xl text-center">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-5 py-2 text-sm font-semibold text-blue-700">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-5 py-2 text-sm font-semibold text-red-700">
             <Sparkles size={17} />
             Discover ZYNOVA AI Solutions
           </div>
 
-          <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-gray-700 sm:text-4xl lg:text-5xl">
             Creating Technology That
-            <span className="mt-2 block bg-gradient-to-r from-blue-600 via-cyan-500 to-purple-600 bg-clip-text text-transparent">
+            <span className="mt-2 block bg-gradient-to-br from-red-700 via-red-400 to-rose-600 bg-clip-text text-transparent">
               Moves Businesses Forward
             </span>
           </h2>
@@ -174,13 +174,13 @@ export default function Achievements() {
         {/* Company introduction */}
         <div className="mb-24 grid items-center gap-12 lg:grid-cols-2">
           <div>
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Who We Are
             </span>
 
-            <h3 className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl">
+            <h3 className="mt-4 text-3xl font-bold leading-tight text-gray-700 sm:text-4xl">
               Your Partner in the
-              <span className="text-blue-600"> Digital Future</span>
+              <span className="text-red-600"> Digital Future</span>
             </h3>
 
             <p className="mt-6 leading-8 text-gray-600">
@@ -198,8 +198,8 @@ export default function Achievements() {
             </p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-xl border border-blue-100 bg-blue-50/70 p-5">
-                <Target className="mb-3 text-blue-600" size={27} />
+              <div className="rounded-xl border border-red-100 bg-red-50/70 p-5">
+                <Target className="mb-3 text-red-600" size={27} />
                 <h4 className="font-bold text-gray-900">Our Mission</h4>
                 <p className="mt-2 text-sm leading-6 text-gray-600">
                   Make advanced technology practical and accessible for
@@ -207,9 +207,9 @@ export default function Achievements() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-cyan-100 bg-cyan-50/70 p-5">
-                <Rocket className="mb-3 text-cyan-600" size={27} />
-                <h4 className="font-bold text-gray-900">Our Vision</h4>
+              <div className="rounded-xl border border-red-100 bg-red-50/70 p-5">
+                <Rocket className="mb-3 text-red-600" size={27} />
+                <h4 className="font-bold text-gray-700">Our Vision</h4>
                 <p className="mt-2 text-sm leading-6 text-gray-600">
                   Build a smarter future through innovation and intelligent
                   digital experiences.
@@ -220,26 +220,26 @@ export default function Achievements() {
 
           {/* Technology illustration */}
           <div className="relative">
-            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-blue-100 via-cyan-50 to-purple-100 blur-xl" />
+            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-red-100 via-rose-50 to-purple-100 blur-xl" />
 
-            <div className="relative rounded-3xl border border-blue-100 bg-gradient-to-br from-white to-blue-50 p-8 shadow-xl shadow-blue-100/50 sm:p-10">
+            <div className="relative rounded-3xl border border-red-100 bg-gradient-to-br from-white to-red-50 p-8 shadow-xl shadow-red-100/50 sm:p-10">
               <div className="mb-8 flex items-center justify-between">
                 <div>
-                  <p className="text-sm font-semibold text-blue-600">
+                  <p className="text-sm font-semibold text-red-600">
                     ZYNOVA TECHNOLOGY
                   </p>
-                  <h4 className="mt-2 text-2xl font-bold text-gray-900">
+                  <h4 className="mt-2 text-2xl font-bold text-gray-700">
                     Innovation in Action
                   </h4>
                 </div>
-                <div className="rounded-2xl bg-blue-600 p-4 text-white shadow-lg shadow-blue-200">
+                <div className="rounded-2xl bg-red-600 p-4 text-white shadow-lg shadow-red-200">
                   <BrainCircuit size={30} />
                 </div>
               </div>
 
               <div className="grid grid-cols-2 gap-4">
-                <div className="rounded-2xl border border-blue-100 bg-white p-5">
-                  <Code2 className="mb-4 text-blue-600" size={28} />
+                <div className="rounded-2xl border border-red-100 bg-white p-5">
+                  <Code2 className="mb-4 text-red-600" size={28} />
                   <h5 className="font-bold text-gray-900">Development</h5>
                   <p className="mt-2 text-sm text-gray-500">
                     Modern digital products
@@ -247,7 +247,7 @@ export default function Achievements() {
                 </div>
 
                 <div className="rounded-2xl border border-cyan-100 bg-white p-5">
-                  <Workflow className="mb-4 text-cyan-600" size={28} />
+                  <Workflow className="mb-4 text-red-600" size={28} />
                   <h5 className="font-bold text-gray-900">Automation</h5>
                   <p className="mt-2 text-sm text-gray-500">
                     Smarter workflows
@@ -255,7 +255,7 @@ export default function Achievements() {
                 </div>
 
                 <div className="rounded-2xl border border-purple-100 bg-white p-5">
-                  <Cloud className="mb-4 text-purple-600" size={28} />
+                  <Cloud className="mb-4 text-red-600" size={28} />
                   <h5 className="font-bold text-gray-900">Cloud Systems</h5>
                   <p className="mt-2 text-sm text-gray-500">
                     Connected infrastructure
@@ -263,20 +263,20 @@ export default function Achievements() {
                 </div>
 
                 <div className="rounded-2xl border border-indigo-100 bg-white p-5">
-                  <Cpu className="mb-4 text-indigo-600" size={28} />
-                  <h5 className="font-bold text-gray-900">AI Solutions</h5>
+                  <Cpu className="mb-4 text-red-600" size={28} />
+                  <h5 className="font-bold text-gray-700">AI Solutions</h5>
                   <p className="mt-2 text-sm text-gray-500">
                     Intelligent technology
                   </p>
                 </div>
               </div>
 
-              <div className="mt-6 rounded-2xl bg-gradient-to-r from-blue-600 to-cyan-500 p-6 text-white">
+              <div className="mt-6 rounded-2xl bg-gradient-to-r from-red-600 to-rose-500 p-6 text-white">
                 <div className="flex items-center gap-3">
                   <Sparkles size={24} />
                   <h5 className="font-bold">Think. Innovate. Transform.</h5>
                 </div>
-                <p className="mt-3 text-sm leading-6 text-blue-50">
+                <p className="mt-3 text-sm leading-6 text-red-50">
                   Turning business challenges into opportunities through
                   intelligent technology.
                 </p>
@@ -288,10 +288,10 @@ export default function Achievements() {
         {/* Company focus cards */}
         <div className="mb-24">
           <div className="mb-12 text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               What Drives Us
             </span>
-            <h3 className="mt-4 text-3xl font-bold text-gray-900 sm:text-4xl">
+            <h3 className="mt-4 text-3xl font-bold text-gray-700 sm:text-4xl">
               Our Strategic Focus
             </h3>
             <p className="mx-auto mt-4 max-w-2xl leading-7 text-gray-600">
@@ -307,18 +307,18 @@ export default function Achievements() {
               return (
                 <div
                   key={item.number}
-                  className="group rounded-2xl border border-blue-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-blue-300 hover:shadow-xl hover:shadow-blue-100/60"
+                  className="group rounded-2xl border border-red-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-red-300 hover:shadow-xl hover:shadow-red-100/60"
                 >
                   <div className="mb-6 flex items-center justify-between">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white shadow-lg shadow-blue-100 transition-transform duration-300 group-hover:scale-110">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-red-600 to-rose-600 text-white shadow-lg shadow-red-100 transition-transform duration-300 group-hover:scale-110">
                       <Icon size={27} />
                     </div>
-                    <span className="text-3xl font-extrabold text-blue-100">
+                    <span className="text-3xl font-extrabold text-red-100">
                       {item.number}
                     </span>
                   </div>
 
-                  <h4 className="mb-3 text-xl font-bold text-gray-900">
+                  <h4 className="mb-3 text-xl font-bold text-gray-700">
                     {item.title}
                   </h4>
 
@@ -334,10 +334,10 @@ export default function Achievements() {
         {/* Services and capabilities */}
         <div className="mb-24">
           <div className="mx-auto mb-12 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Our Capabilities
             </span>
-            <h3 className="mt-4 text-3xl font-bold text-gray-900 sm:text-4xl">
+            <h3 className="mt-4 text-3xl font-bold text-gray-700 sm:text-4xl">
               Technology Services for Modern Businesses
             </h3>
             <p className="mt-4 leading-7 text-gray-600">
@@ -354,13 +354,13 @@ export default function Achievements() {
               return (
                 <div
                   key={item.title}
-                  className="group rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl"
+                  className="group rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-red-200 hover:shadow-xl"
                 >
                   <div className={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl ${item.color}`}>
                     <Icon size={28} />
                   </div>
 
-                  <h4 className="text-xl font-bold text-gray-900">
+                  <h4 className="text-xl font-bold text-gray-700">
                     {item.title}
                   </h4>
 
@@ -368,7 +368,7 @@ export default function Achievements() {
                     {item.description}
                   </p>
 
-                  <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-blue-600 transition-all group-hover:gap-3">
+                  <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-red-600 transition-all group-hover:gap-3">
                     Explore possibilities
                     <ArrowRight size={16} />
                   </div>
@@ -381,10 +381,10 @@ export default function Achievements() {
         {/* Company values */}
         <div className="mb-24">
           <div className="mb-12 text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               What Matters to Us
             </span>
-            <h3 className="mt-4 text-3xl font-bold text-gray-900 sm:text-4xl">
+            <h3 className="mt-4 text-3xl font-bold text-gray-700 sm:text-4xl">
               Our Core Values
             </h3>
             <p className="mx-auto mt-4 max-w-2xl leading-7 text-gray-600">
@@ -400,13 +400,13 @@ export default function Achievements() {
               return (
                 <div
                   key={item.title}
-                  className="rounded-2xl border border-gray-100 bg-gradient-to-br from-white to-blue-50/50 p-7 transition-all duration-300 hover:border-cyan-200 hover:shadow-lg"
+                  className="rounded-2xl border border-gray-100 bg-gradient-to-br from-white to-red-50/50 p-7 transition-all duration-300 hover:border-red-200 hover:shadow-lg"
                 >
-                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-blue-600 shadow-sm">
+                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-red-600 shadow-sm">
                     <Icon size={25} />
                   </div>
 
-                  <h4 className="text-lg font-bold text-gray-900">
+                  <h4 className="text-lg font-bold text-gray-700">
                     {item.title}
                   </h4>
 
@@ -420,15 +420,15 @@ export default function Achievements() {
         </div>
 
         {/* Why work with us */}
-        <div className="mb-24 grid items-center gap-12 rounded-3xl border border-blue-100 bg-gradient-to-br from-blue-50/80 via-white to-cyan-50/70 p-8 sm:p-12 lg:grid-cols-2">
+        <div className="mb-24 grid items-center gap-12 rounded-3xl border border-red-100 bg-gradient-to-br from-red-50/80 via-white to-rose-50/70 p-8 sm:p-12 lg:grid-cols-2">
           <div>
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               The ZYNOVA Advantage
             </span>
 
-            <h3 className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl">
+            <h3 className="mt-4 text-3xl font-bold leading-tight text-gray-700 sm:text-4xl">
               Built Around Your
-              <span className="text-blue-600"> Business Success</span>
+              <span className="text-red-600"> Business Success</span>
             </h3>
 
             <p className="mt-5 leading-8 text-gray-600">
@@ -447,7 +447,7 @@ export default function Achievements() {
               >
                 <CheckCircle2
                   size={21}
-                  className="mt-0.5 shrink-0 text-cyan-600"
+                  className="mt-0.5 shrink-0 text-red-600"
                 />
                 <p className="text-sm font-medium leading-6 text-gray-700">
                   {benefit}
@@ -458,7 +458,7 @@ export default function Achievements() {
         </div>
 
         {/* Final CTA */}
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-700 via-blue-600 to-cyan-600 px-8 py-14 text-center shadow-xl shadow-blue-200/60 sm:px-14">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-red-400 to-rose-500 px-8 py-14 text-center shadow-xl shadow-red-200/60 sm:px-14">
           <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full border border-white/10" />
           <div className="pointer-events-none absolute -bottom-28 -left-16 h-72 w-72 rounded-full border border-white/10" />
 
@@ -471,7 +471,7 @@ export default function Achievements() {
               Let's Build Something Intelligent
             </h3>
 
-            <p className="mx-auto mt-5 max-w-2xl leading-8 text-blue-50">
+            <p className="mx-auto mt-5 max-w-2xl leading-8 text-red-100">
               Have an idea, a business challenge, or a vision for your next
               digital product? Let's explore how AI, software development,
               and automation can help bring it to life.
@@ -479,7 +479,7 @@ export default function Achievements() {
 
           <Link
   href="/contact"
-  className="mt-8 inline-flex min-h-[56px] min-w-[240px] items-center justify-center gap-3 whitespace-nowrap rounded-full bg-white px-8 py-4 text-base font-bold text-black shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-xl"
+  className="mt-8 inline-flex min-h-[56px] min-w-[240px] items-center justify-center gap-3 whitespace-nowrap rounded-full bg-white px-8 py-4 text-base font-bold text-black shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-red-700 hover:shadow-xl"
 >
   Start a Conversation
   <ArrowRight size={20} className="shrink-0 text-black" />

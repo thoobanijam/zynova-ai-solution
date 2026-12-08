@@ -1,7 +1,6 @@
 
 "use client";
-
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -163,7 +162,22 @@ const consultationDurations = [
   "Not sure yet",
 ];
 
+
 export default function ConsultationPage() {
+  const [today, setToday] = useState("");
+
+  useEffect(() => {
+    const date = new Date();
+
+    const localToday = new Date(
+      date.getTime() - date.getTimezoneOffset() * 60000
+    )
+      .toISOString()
+      .split("T")[0];
+
+    setToday(localToday);
+  }, []);
+
   const [selectedTopic, setSelectedTopic] = useState(
     "AI Strategy & Innovation"
   );
@@ -749,14 +763,12 @@ export default function ConsultationPage() {
                             Preferred Date
                           </label>
                           <input
-                            type="date"
-                            min={new Date().toISOString().split("T")[0]}
-                            value={form.date}
-                            onChange={(e) =>
-                              updateForm("date", e.target.value)
-                            }
-                            className="w-full rounded-xl border border-slate-200 bg-[#fafbff] px-4 py-3.5 text-sm outline-none focus:border-violet-500 focus:ring-4 focus:ring-violet-100"
-                          />
+  type="date"
+  min={today || undefined}
+  value={form.date}
+  onChange={(e) => updateForm("date", e.target.value)}
+  className="w-full rounded-xl border border-slate-200 bg-[#fafbff] px-4 py-3.5 text-sm outline-none focus:border-violet-500 focus:ring-4 focus:ring-violet-100"
+/>
                         </div>
 
                         <div>

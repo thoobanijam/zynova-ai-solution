@@ -26,6 +26,7 @@ import {
   MonitorSmartphone,
   Building2,
 } from "lucide-react";
+import WhoweareImage from "../Component/WhoweareImage";
 
 const values = [
   {
@@ -34,7 +35,7 @@ const values = [
     description:
       "We explore new technologies and creative approaches to develop solutions that address evolving business challenges.",
     icon: Lightbulb,
-    color: "bg-blue-50 text-blue-600",
+    color: "bg-red-50 text-red-600",
   },
   {
     number: "02",
@@ -170,21 +171,21 @@ export default function AboutPage() {
     <main className="overflow-hidden bg-white text-slate-800">
 
       {/* HERO SECTION */}
-      <section className="relative isolate bg-gradient-to-br from-slate-50 via-blue-50 to-violet-50 px-6 pb-24 pt-32 sm:pt-36">
-        <div className="pointer-events-none absolute -left-28 top-10 h-80 w-80 rounded-full bg-blue-300/20 blur-3xl" />
-        <div className="pointer-events-none absolute -right-28 bottom-0 h-96 w-96 rounded-full bg-violet-300/20 blur-3xl" />
+      <section className="relative isolate bg-gradient-to-br from-slate-50 via-red-50 to-rose-50 px-6 pb-24 pt-32 sm:pt-36">
+        <div className="pointer-events-none absolute -left-28 top-10 h-80 w-80 rounded-full bg-red-300/20 blur-3xl" />
+        <div className="pointer-events-none absolute -right-28 bottom-0 h-96 w-96 rounded-full bg-rose-300/20 blur-3xl" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
 
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white/80 px-4 py-2 text-sm font-semibold text-blue-700 shadow-sm">
+            <div className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-white/80 px-4 py-2 text-sm font-semibold text-red-700 shadow-sm">
               <Sparkles size={16} />
               About ZYNOVA AI Solutions
             </div>
 
             <h1 className="mt-7 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
               Empowering Businesses Through{" "}
-              <span className="bg-gradient-to-r from-blue-600 via-violet-600 to-cyan-500 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-red-600 via-rose-600 to-pink-500 bg-clip-text text-transparent">
                 Intelligent Innovation
               </span>
             </h1>
@@ -200,7 +201,7 @@ export default function AboutPage() {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 href="/#services"
-                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 px-7 py-4 font-semibold text-white shadow-lg shadow-blue-500/20 transition hover:-translate-y-1"
+                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 px-7 py-4 font-semibold text-white shadow-lg shadow-red-500/20 transition hover:-translate-y-1"
               >
                 Explore Our Services
                 <ArrowRight size={18} />
@@ -208,7 +209,7 @@ export default function AboutPage() {
 
               <Link
                 href="/#contact"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-7 py-4 font-semibold text-slate-700 transition hover:border-blue-400 hover:text-blue-700"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-7 py-4 font-semibold text-slate-700 transition hover:border-red-400 hover:text-red-700"
               >
                 Connect With Us
                 <ArrowUpRight size={18} />
@@ -217,11 +218,11 @@ export default function AboutPage() {
 
             <div className="mt-10 flex flex-wrap gap-x-7 gap-y-4 text-sm font-medium text-slate-600">
               <span className="flex items-center gap-2">
-                <CheckCircle2 size={17} className="text-blue-600" />
+                <CheckCircle2 size={17} className="text-red-600" />
                 Innovation Driven
               </span>
               <span className="flex items-center gap-2">
-                <CheckCircle2 size={17} className="text-blue-600" />
+                <CheckCircle2 size={17} className="text-red-600" />
                 Business Focused
               </span>
             </div>
@@ -229,12 +230,12 @@ export default function AboutPage() {
 
           {/* HERO VISUAL */}
           <div className="relative mx-auto w-full max-w-lg">
-            <div className="absolute inset-5 rounded-full bg-gradient-to-br from-blue-300/40 to-violet-300/40 blur-3xl" />
+            <div className="absolute inset-5 rounded-full bg-gradient-to-br from-red-300/40 to-rose-300/40 blur-3xl" />
 
-            <div className="relative rounded-[2rem] border border-white bg-white/80 p-7 shadow-2xl shadow-blue-900/10 backdrop-blur-xl sm:p-9">
+            <div className="relative rounded-[2rem] border border-white bg-white/80 p-7 shadow-2xl shadow-red-900/10 backdrop-blur-xl sm:p-9">
               <div className="flex items-center justify-between border-b border-slate-100 pb-5">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-600">
+                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-red-600">
                     Our Identity
                   </p>
                   <h2 className="mt-1 text-xl font-bold text-slate-900">
@@ -242,28 +243,28 @@ export default function AboutPage() {
                   </h2>
                 </div>
 
-                <div className="rounded-xl bg-blue-50 p-3 text-blue-600">
+                <div className="rounded-xl bg-red-50 p-3 text-red-600">
                   <BrainCircuit size={27} />
                 </div>
               </div>
 
               <div className="flex justify-center py-12">
-                <div className="relative flex h-48 w-48 items-center justify-center rounded-full border border-blue-200 bg-gradient-to-br from-blue-50 via-white to-violet-100 shadow-inner">
-                  <div className="absolute inset-4 rounded-full border border-dashed border-blue-300" />
+                <div className="relative flex h-48 w-48 items-center justify-center rounded-full border border-red-200 bg-gradient-to-br from-red-50 via-white to-rose-100 shadow-inner">
+                  <div className="absolute inset-4 rounded-full border border-dashed border-red-300" />
 
-                  <div className="flex h-28 w-28 items-center justify-center rounded-3xl bg-gradient-to-br from-blue-600 to-violet-600 text-white shadow-xl shadow-blue-500/30">
+                  <div className="flex h-28 w-28 items-center justify-center rounded-3xl bg-gradient-to-br from-red-600 to-rose-600 text-white shadow-xl shadow-red-500/30">
                     <Sparkles size={55} />
                   </div>
 
-                  <div className="absolute -right-3 top-7 rounded-xl bg-white p-3 text-cyan-600 shadow-lg">
+                  <div className="absolute -right-3 top-7 rounded-xl bg-white p-3 text-red-600 shadow-lg">
                     <Cpu size={23} />
                   </div>
 
-                  <div className="absolute -bottom-2 left-4 rounded-xl bg-white p-3 text-violet-600 shadow-lg">
+                  <div className="absolute -bottom-2 left-4 rounded-xl bg-white p-3 text-red-600 shadow-lg">
                     <Database size={23} />
                   </div>
 
-                  <div className="absolute -left-3 top-8 rounded-xl bg-white p-3 text-blue-600 shadow-lg">
+                  <div className="absolute -left-3 top-8 rounded-xl bg-white p-3 text-red-600 shadow-lg">
                     <Cloud size={23} />
                   </div>
                 </div>
@@ -294,7 +295,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
 
           <div>
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Who We Are
             </span>
 
@@ -324,8 +325,8 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-2 gap-5">
-            <div className="rounded-3xl border border-blue-100 bg-blue-50 p-7">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-blue-600 shadow-sm">
+            <div className="rounded-3xl border border-red-100 bg-red-50 p-7">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-red-600 shadow-sm">
                 <BrainCircuit size={26} />
               </div>
               <h3 className="mt-6 text-lg font-bold text-slate-900">
@@ -336,8 +337,8 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="mt-10 rounded-3xl border border-violet-100 bg-violet-50 p-7">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-violet-600 shadow-sm">
+            <div className="mt-10 rounded-3xl border border-red-100 bg-red-50 p-7">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-red-600 shadow-sm">
                 <Code2 size={26} />
               </div>
               <h3 className="mt-6 text-lg font-bold text-slate-900">
@@ -348,8 +349,8 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="rounded-3xl border border-cyan-100 bg-cyan-50 p-7">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-cyan-600 shadow-sm">
+            <div className="rounded-3xl border border-red-100 bg-red-50 p-7">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-red-600 shadow-sm">
                 <Workflow size={26} />
               </div>
               <h3 className="mt-6 text-lg font-bold text-slate-900">
@@ -360,8 +361,8 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="mt-10 rounded-3xl border border-emerald-100 bg-emerald-50 p-7">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-emerald-600 shadow-sm">
+            <div className="mt-10 rounded-3xl border border-red-100 bg-red-50 p-7">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-red-600 shadow-sm">
                 <Globe2 size={26} />
               </div>
               <h3 className="mt-6 text-lg font-bold text-slate-900">
@@ -380,7 +381,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl">
 
           <div className="mx-auto max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Our Story
             </span>
 
@@ -398,7 +399,7 @@ export default function AboutPage() {
           </div>
 
           <div className="relative mx-auto mt-16 max-w-4xl">
-            <div className="absolute bottom-10 left-7 top-10 w-px bg-gradient-to-b from-blue-300 via-violet-300 to-cyan-300 sm:left-1/2" />
+            <div className="absolute bottom-10 left-7 top-10 w-px bg-gradient-to-b from-red-300 via-violet-300 to-cyan-300 sm:left-1/2" />
 
             {[
               {
@@ -430,7 +431,7 @@ export default function AboutPage() {
                     : "sm:flex-row-reverse"
                 }`}
               >
-                <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border-4 border-white bg-gradient-to-br from-blue-600 to-violet-600 text-sm font-bold text-white shadow-lg sm:absolute sm:left-1/2 sm:-translate-x-1/2">
+                <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border-4 border-white bg-gradient-to-br from-red-600 to-pink-600 text-sm font-bold text-white shadow-lg sm:absolute sm:left-1/2 sm:-translate-x-1/2">
                   {item.number}
                 </div>
 
@@ -461,7 +462,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl">
 
           <div className="mx-auto mb-14 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Our Direction
             </span>
             <h2 className="mt-4 text-3xl font-extrabold text-slate-900 sm:text-4xl">
@@ -475,7 +476,7 @@ export default function AboutPage() {
 
           <div className="grid gap-8 md:grid-cols-2">
 
-            <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-600 to-cyan-600 p-9 text-white shadow-xl shadow-blue-500/10 sm:p-12">
+            <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-red-600 to-pink-600 p-9 text-white shadow-xl shadow-red-500/10 sm:p-12">
               <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full bg-white/10 blur-2xl" />
 
               <div className="relative">
@@ -483,7 +484,7 @@ export default function AboutPage() {
                   <Target size={33} />
                 </div>
 
-                <p className="mt-8 text-sm font-bold uppercase tracking-[0.2em] text-blue-100">
+                <p className="mt-8 text-sm font-bold uppercase tracking-[0.2em] text-red-100">
                   Our Mission
                 </p>
 
@@ -491,7 +492,7 @@ export default function AboutPage() {
                   Creating Technology With Purpose
                 </h3>
 
-                <p className="mt-6 leading-8 text-blue-50">
+                <p className="mt-6 leading-8 text-red-50">
                   Our mission is to explore and develop intelligent digital
                   solutions that help businesses address challenges,
                   simplify processes, improve user experiences, and embrace
@@ -500,7 +501,7 @@ export default function AboutPage() {
               </div>
             </div>
 
-            <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-violet-600 to-indigo-700 p-9 text-white shadow-xl shadow-violet-500/10 sm:p-12">
+            <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-red-600 to-pink-600 p-9 text-white shadow-xl shadow-red-500/10 sm:p-12">
               <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full bg-white/10 blur-2xl" />
 
               <div className="relative">
@@ -533,7 +534,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl">
 
           <div className="mx-auto mb-16 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               What We Believe In
             </span>
 
@@ -554,7 +555,7 @@ export default function AboutPage() {
               return (
                 <div
                   key={value.number}
-                  className="group rounded-3xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-blue-900/5"
+                  className="group rounded-3xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-red-900/5"
                 >
                   <div className="flex items-center justify-between">
                     <div
@@ -588,7 +589,7 @@ export default function AboutPage() {
 
           <div className="grid items-end gap-8 md:grid-cols-2">
             <div>
-              <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+              <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
                 What We Do
               </span>
 
@@ -610,9 +611,9 @@ export default function AboutPage() {
               return (
                 <div
                   key={capability.title}
-                  className="rounded-2xl border border-slate-200 bg-white p-7 transition hover:border-blue-200 hover:bg-blue-50/40 hover:shadow-lg"
+                  className="rounded-2xl border border-slate-200 bg-white p-7 transition hover:border-red-200 hover:bg-red-50/40 hover:shadow-lg"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-blue-50 to-violet-50 text-blue-600">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-red-50 to-pink-50 text-red-600">
                     <Icon size={28} />
                   </div>
 
@@ -631,11 +632,11 @@ export default function AboutPage() {
       </section>
 
       {/* OUR APPROACH */}
-      <section className="bg-gradient-to-br from-slate-50 via-blue-50 to-violet-50 px-6 py-24">
+      <section className="bg-gradient-to-br from-slate-50 via-red-50 to-pink-50 px-6 py-24">
         <div className="mx-auto max-w-7xl">
 
           <div className="mx-auto mb-16 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Our Philosophy
             </span>
 
@@ -656,7 +657,7 @@ export default function AboutPage() {
                 key={principle.number}
                 className="rounded-2xl border border-white bg-white p-7 shadow-sm transition hover:-translate-y-2 hover:shadow-lg"
               >
-                <span className="text-4xl font-extrabold text-blue-100">
+                <span className="text-4xl font-extrabold text-red-100">
                   {principle.number}
                 </span>
 
@@ -678,7 +679,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl">
 
           <div className="mx-auto mb-14 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-600">
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-red-600">
               Who We Support
             </span>
 
@@ -700,9 +701,9 @@ export default function AboutPage() {
               return (
                 <div
                   key={audience.title}
-                  className="rounded-3xl border border-slate-200 bg-white p-8 transition hover:border-blue-200 hover:shadow-xl"
+                  className="rounded-3xl border border-slate-200 bg-white p-8 transition hover:border-red-200 hover:shadow-xl"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-blue-600">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-red-50 text-red-600">
                     <Icon size={28} />
                   </div>
 
@@ -721,9 +722,9 @@ export default function AboutPage() {
       </section>
 
       {/* FINAL CTA */}
-      <section className="relative overflow-hidden bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 px-6 py-24 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-r from-red-600 via-pink-600 to-red-600 px-6 py-24 text-white">
         <div className="absolute -right-20 -top-20 h-80 w-80 rounded-full bg-white/10 blur-3xl" />
-        <div className="absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-cyan-300/20 blur-3xl" />
+        <div className="absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-pink-300/20 blur-3xl" />
 
         <div className="relative mx-auto max-w-4xl text-center">
           <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl border border-white/20 bg-white/10">
@@ -734,7 +735,7 @@ export default function AboutPage() {
             Let's Build a Smarter Future Together
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-blue-100">
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-pink-100">
             Every great digital solution begins with an idea. Tell us about
             your goals and let's explore how technology can help bring your
             vision to life.
@@ -743,7 +744,7 @@ export default function AboutPage() {
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Link
               href="/#contact"
-              className="inline-flex items-center gap-2 rounded-xl bg-white px-8 py-4 font-bold text-blue-700 shadow-xl transition hover:-translate-y-1 hover:bg-blue-50"
+              className="inline-flex items-center gap-2 rounded-xl bg-white px-8 py-4 font-bold text-red-700 shadow-xl transition hover:-translate-y-1 hover:bg-red-50"
             >
               Get in Touch
               <ArrowRight size={19} />
@@ -759,7 +760,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-
+<WhoweareImage/>
     </main>
   );
 }

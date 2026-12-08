@@ -19,19 +19,13 @@ type DropdownItem = {
 type NavLink = {
   name: string;
   href: string;
-  dropdown: DropdownItem[];
+  dropdown?: DropdownItem[];
 };
 
 const navLinks: NavLink[] = [
   {
     name: "Home",
     href: "/",
-      dropdown: [
-      { name: "Overview", href: "/overview" },
-      { name: "Why Choose Us", href: "/why-choose-us" },
-      { name: "Industries We Serve", href: "/industries" },
-      { name: "Latest Updates", href: "/updates" },
-    ],
   },
   {
     name: "About",
@@ -69,28 +63,10 @@ const navLinks: NavLink[] = [
       { name: "API Integration", href: "/api-integration" },
     ],
   },
-  {
-    name: "Solutions",
-    href: "/solutions",
-    dropdown: [
-      { name: "AI Automation", href: "/automation" },
-      { name: "Business Intelligence", href: "/business-intelligence" },
-      { name: "Enterprise Solutions", href: "/enterprise" },
-      { name: "Retail Solutions", href: "/retail" },
-      { name: "E-commerce Solutions", href: "/ecommerce" },
-      { name: "Digital Transformation", href: "/digital-transformation" },
-    ],
-  },
+  
   {
     name: "Contact",
     href: "/contact",
-    dropdown: [
-      { name: "Contact Us", href: "/contact" },
-      { name: "Get a Quote", href: "/quote" },
-      { name: "Book a Consultation", href: "/consultation" },
-      { name: "Technical Support", href: "/support" },
-      { name: "FAQs", href: "/faq" },
-    ],
   },
 ];
 
@@ -100,14 +76,14 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
 
-  // Navigate to a page or homepage section
+  // Navigate to a page
   const handleNavigation = (href: string) => {
     setIsOpen(false);
     setActiveDropdown(null);
     router.push(href);
   };
 
-  // Open or close mobile dropdown
+  // Toggle mobile dropdown
   const toggleDropdown = (name: string) => {
     setActiveDropdown((previous) =>
       previous === name ? null : name
@@ -128,16 +104,16 @@ export default function Navbar() {
             className="group flex shrink-0 items-center gap-3 text-left"
             aria-label="Go to homepage"
           >
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-violet-600 shadow-lg shadow-blue-500/30 transition-transform duration-300 group-hover:scale-110">
-              <BrainCircuit className="h-7 w-7 text-white" />
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-red-600 to-rose-600 shadow-lg shadow-red-500/30 transition-transform duration-300 group-hover:scale-110">
+              <BrainCircuit className="h-7 w-7 text-grey " />
             </div>
 
             <div className="flex flex-col">
-              <span className="text-2xl font-extrabold leading-none tracking-tight text-gray-900">
-                ZYNOVA<span className="text-blue-600">.</span>
+              <span className="text-2xl font-extrabold leading-none tracking-tight text-gray-700">
+                ZYNOVA<span className="text-red-600">.</span>
               </span>
 
-              <span className="mt-1 text-[9px] font-semibold uppercase tracking-[3px] text-gray-500">
+              <span className="mt-1 text-[9px] font-semibold uppercase tracking-[3px] text-gray-600">
                 AI Solutions
               </span>
             </div>
@@ -149,37 +125,43 @@ export default function Navbar() {
             {navLinks.map((link) => (
               <div key={link.name} className="group relative">
 
-                {/* MAIN NAVIGATION BUTTON */}
                 <button
                   type="button"
                   onClick={() => handleNavigation(link.href)}
-                  className="flex items-center gap-1.5 py-3 text-sm font-semibold text-gray-700 transition-colors hover:text-blue-600"
-                  aria-haspopup="true"
+                  className="flex items-center gap-1.5 py-3 text-sm font-semibold text-gray-700 transition-colors hover:text-red-600"
+                  aria-haspopup={
+                    link.dropdown?.length ? "true" : undefined
+                  }
                 >
                   {link.name}
 
-                  <ChevronDown
-                    size={15}
-                    className="transition-transform duration-300 group-hover:rotate-180"
-                  />
+                  {link.dropdown && link.dropdown.length > 0 && (
+                    <ChevronDown
+                      size={15}
+                      className="transition-transform duration-300 group-hover:rotate-180"
+                    />
+                  )}
                 </button>
 
                 {/* DESKTOP DROPDOWN */}
-                <div className="invisible absolute left-0 top-full z-50 max-h-[75vh] w-64 translate-y-2 overflow-y-auto rounded-xl border border-gray-100 bg-white py-3 opacity-0 shadow-xl transition-all duration-300 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                {link.dropdown && link.dropdown.length > 0 && (
+                  <div className="invisible absolute left-0 top-full z-50 max-h-[75vh] w-64 translate-y-2 overflow-y-auto rounded-xl border border-gray-100 bg-white py-3 opacity-0 shadow-xl transition-all duration-300 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
 
-                  {link.dropdown.map((item) => (
-                    <button
-                      key={item.name}
-                      type="button"
-                      onClick={() => handleNavigation(item.href)}
-                      className="flex w-full items-center justify-between px-5 py-3 text-left text-sm text-gray-600 transition-colors hover:bg-blue-50 hover:text-blue-600"
-                    >
-                      {item.name}
-                      <span className="text-blue-400">→</span>
-                    </button>
-                  ))}
+                    {link.dropdown.map((item) => (
+                      <button
+                        key={item.name}
+                        type="button"
+                        onClick={() => handleNavigation(item.href)}
+                        className="flex w-full items-center justify-between px-5 py-3 text-left text-sm text-gray-600 transition-colors hover:bg-red-50 hover:text-red-600"
+                      >
+                        {item.name}
+                        <span className="text-red-400">→</span>
+                      </button>
+                    ))}
 
-                </div>
+                  </div>
+                )}
+
               </div>
             ))}
 
@@ -189,9 +171,9 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => handleNavigation("/#contact")}
-            className="hidden shrink-0 items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-violet-600 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/30 lg:inline-flex"
+            className="hidden shrink-0 items-center gap-2 rounded-full bg-gradient-to-br from-red-600 to-rose-600 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-red-500/30 lg:inline-flex"
           >
-            <MessageCircle size={18} />
+            <MessageCircle size={18} className='font-bold' />
             Ask Me
           </button>
 
@@ -224,46 +206,52 @@ export default function Navbar() {
                   <button
                     type="button"
                     onClick={() => handleNavigation(link.href)}
-                    className="py-4 font-semibold text-gray-700 transition-colors hover:text-blue-600"
+                    className="py-4 font-semibold text-gray-700 transition-colors hover:text-red-600"
                   >
                     {link.name}
                   </button>
 
-                  {/* MOBILE DROPDOWN TOGGLE */}
-                  <button
-                    type="button"
-                    onClick={() => toggleDropdown(link.name)}
-                    className="p-3 text-gray-600 transition-colors hover:text-blue-600"
-                    aria-label={`Toggle ${link.name} submenu`}
-                    aria-expanded={activeDropdown === link.name}
-                  >
-                    <ChevronDown
-                      size={19}
-                      className={`transition-transform duration-300 ${
-                        activeDropdown === link.name ? "rotate-180" : ""
-                      }`}
-                    />
-                  </button>
+                  {/* MOBILE DROPDOWN ARROW */}
+                  {link.dropdown && link.dropdown.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => toggleDropdown(link.name)}
+                      className="p-3 text-gray-600 transition-colors hover:text-red-600"
+                      aria-label={`Toggle ${link.name} submenu`}
+                      aria-expanded={activeDropdown === link.name}
+                    >
+                      <ChevronDown
+                        size={19}
+                        className={`transition-transform duration-300 ${
+                          activeDropdown === link.name
+                            ? "rotate-180"
+                            : ""
+                        }`}
+                      />
+                    </button>
+                  )}
 
                 </div>
 
                 {/* MOBILE DROPDOWN ITEMS */}
-                {activeDropdown === link.name && (
-                  <div className="flex flex-col gap-1 pb-3 pl-5">
+                {link.dropdown &&
+                  link.dropdown.length > 0 &&
+                  activeDropdown === link.name && (
+                    <div className="flex flex-col gap-1 pb-3 pl-5">
 
-                    {link.dropdown.map((item) => (
-                      <button
-                        key={item.name}
-                        type="button"
-                        onClick={() => handleNavigation(item.href)}
-                        className="w-full rounded-lg px-3 py-2.5 text-left text-sm text-gray-500 transition-colors hover:bg-blue-50 hover:text-blue-600"
-                      >
-                        → {item.name}
-                      </button>
-                    ))}
+                      {link.dropdown.map((item) => (
+                        <button
+                          key={item.name}
+                          type="button"
+                          onClick={() => handleNavigation(item.href)}
+                          className="w-full rounded-lg px-3 py-2.5 text-left text-sm text-gray-500 transition-colors hover:bg-red-50 hover:text-red-600"
+                        >
+                          → {item.name}
+                        </button>
+                      ))}
 
-                  </div>
-                )}
+                    </div>
+                  )}
 
               </div>
             ))}
@@ -272,7 +260,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => handleNavigation("/#contact")}
-              className="mt-6 flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-violet-600 px-6 py-3 font-semibold text-white"
+              className="mt-6 flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-br from-red-600 to-rose-600 px-6 py-3 font-semibold text-white"
             >
               <MessageCircle size={18} />
               Ask Me
